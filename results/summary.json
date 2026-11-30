@@ -1,0 +1,49 @@
+{
+  "total": 1200,
+  "positives": 600,
+  "negatives": 600,
+  "totals": {
+    "discrete": {
+      "missed": 222,
+      "false_positive": 0,
+      "correct": 978
+    },
+    "swept": {
+      "missed": 0,
+      "false_positive": 0,
+      "correct": 1200
+    }
+  },
+  "median_ns_per_query": {
+    "discrete": 232.9,
+    "swept": 933.3
+  },
+  "timing_samples_ns": {
+    "discrete": [
+      232.86388888888888,
+      226.85,
+      234.63888888888889,
+      241.19166666666666,
+      232.87222222222223,
+      235.30833333333334,
+      225.14166666666668,
+      226.39444444444445
+    ],
+    "swept": [
+      946.1083333333333,
+      921.9277777777778,
+      925.3916666666667,
+      965.7472222222223,
+      1003.4388888888889,
+      937.2888888888889,
+      929.2916666666666,
+      908.3833333333333
+    ]
+  },
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64"
+  },
+  "methodology": "1200 single-update cases; 8 measured batches after 1 warm-up; 36000 queries per batch; rendering excluded"
+}
